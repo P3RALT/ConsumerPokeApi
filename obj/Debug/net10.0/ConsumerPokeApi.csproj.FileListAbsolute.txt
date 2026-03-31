@@ -1,0 +1,14 @@
+C:\Users\suporteti\Documents\ConsumerPokeApi\bin\Debug\net10.0\ConsumerPokeApi.exe
+C:\Users\suporteti\Documents\ConsumerPokeApi\bin\Debug\net10.0\ConsumerPokeApi.deps.json
+C:\Users\suporteti\Documents\ConsumerPokeApi\bin\Debug\net10.0\ConsumerPokeApi.runtimeconfig.json
+C:\Users\suporteti\Documents\ConsumerPokeApi\bin\Debug\net10.0\ConsumerPokeApi.dll
+C:\Users\suporteti\Documents\ConsumerPokeApi\bin\Debug\net10.0\ConsumerPokeApi.pdb
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.AssemblyInfoInputs.cache
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.AssemblyInfo.cs
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.csproj.CoreCompileInputs.cache
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.dll
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\refint\ConsumerPokeApi.dll
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.pdb
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ConsumerPokeApi.genruntimeconfig.cache
+C:\Users\suporteti\Documents\ConsumerPokeApi\obj\Debug\net10.0\ref\ConsumerPokeApi.dll
